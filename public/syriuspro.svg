@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="sp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ba7d9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0b2f59;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#sp)" />
+  <rect x="80" y="150" width="740" height="820" rx="28" fill="#ffffff" opacity="0.08" stroke="#9de6ff" stroke-width="3" />
+  <text x="120" y="240" font-family="Poppins, Arial, sans-serif" font-size="60" font-weight="800" fill="#e8f7ff">SyriusPro</text>
+  <text x="120" y="300" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#9de6ff">
+    Lavage panneaux solaires
+  </text>
+  <text x="120" y="360" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#d6f4ff">
+    Placeholder visuel — remplace ce fichier par ton image réelle (public/syriuspro.png).
+  </text>
+  <rect x="140" y="430" width="620" height="420" rx="22" fill="#ffffff" opacity="0.14" />
+  <text x="170" y="510" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="700" fill="#e8f7ff">
+    Photo de nettoyage de panneaux ici
+  </text>
+  <text x="170" y="570" font-family="Poppins, Arial, sans-serif" font-size="20" fill="#e8f7ff">
+    Technicien harnais, perche eau pure, toit avec panneaux et ciel bleu.
+  </text>
+</svg>
